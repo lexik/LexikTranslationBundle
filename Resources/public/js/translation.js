@@ -488,7 +488,7 @@ const TranslationManager = (() => {
         const params = new URLSearchParams();
         let hasFilters = false;
         
-        document.querySelectorAll('.table input').forEach(input => {
+        document.querySelectorAll('.table thead input').forEach(input => {
             const column = input.getAttribute('id');
             const filterValue = input.value.trim();
             if (filterValue !== '') {
@@ -516,7 +516,7 @@ const TranslationManager = (() => {
     const addFilteredValuesToParams = (params) =>
     {
         let search = false;
-        let inputColumnsFiltered = document.querySelectorAll('.table input');
+        let inputColumnsFiltered = document.querySelectorAll('.table thead input');
 
         inputColumnsFiltered.forEach(input => {
             let column = input.getAttribute('id');
